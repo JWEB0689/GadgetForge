@@ -24,7 +24,7 @@ MAX_LOG_CHARS = 12_000
 MAX_FILE_CHARS = 4_000
 MAX_CONTEXT_FILES = 8
 DEFAULT_GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 
 ANSI_RE = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
 VOLATILE_RE = re.compile(
